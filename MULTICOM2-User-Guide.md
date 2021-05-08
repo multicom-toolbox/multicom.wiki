@@ -111,13 +111,13 @@ The meaning of the columns shown in the above summary list is the following:
 
 `max`: 
 
-`gdt`: 
+`gdt`: average GDT-TS score comparing with models with the cluster
 
-`tm`: 
+`tm`: average TM-score comparing with models with the cluster
 
-`rcla`: 
+`rcla`: Number of regular clashes
 
-`scla`:
+`scla`: Number of severe clashes
 
 `sbrod`: sbrod ranking score
 
