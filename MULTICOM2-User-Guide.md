@@ -111,9 +111,9 @@ The meaning of the columns shown in the above summary list is the following:
 
 `max`: 
 
-`gdt`: average GDT-TS score comparing with models with the cluster
+`gdt`: average GDT-TS score comparing with models within the cluster
 
-`tm`: average TM-score comparing with models with the cluster
+`tm`: average TM-score comparing with models within the cluster
 
 `rcla`: Number of regular clashes
 
