@@ -164,7 +164,7 @@ Examples:
 
 ```
 
-## Configuring multicom2 packing scripts(optional)
+## Configuring multicom2 packing scripts for website display(optional)
 ```
 cd src/pack_multicom/
 python configure.py
