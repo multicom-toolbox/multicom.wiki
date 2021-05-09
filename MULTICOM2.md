@@ -102,7 +102,7 @@ The meaning of the columns shown in the above summary list is the following:
 
 `Temp`: Template name
 
-`Freq`: The frequency of the template being used for modeling
+`Freq`: Frequency of the template being used for modeling
 
 `Ident`: Sequence identity between the template and the query sequence
 
@@ -110,7 +110,7 @@ The meaning of the columns shown in the above summary list is the following:
 
 `Evalue`: E-value of the template hit
 
-`max`: 
+`max`: Maximum pairwise tm-score
 
 `gdt`: average GDT-TS score comparing with models within the cluster
 
@@ -126,7 +126,7 @@ The meaning of the columns shown in the above summary list is the following:
 
 `AveRank`: average ranking score
 
-`Prec.`: precision
+`Prec`: precision
  
 `Recall`: recall
 
