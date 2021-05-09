@@ -10,6 +10,7 @@
       * [Where can I find the ab initio models in the output folder?](#Where-can-I-find-the-ab-initio-models-in-the-output-folder?)
       * [How do I report a bug?](#how-do-i-report-a-bug)
    * [Output formats](#output-formats)
+   * [Summary of command lines](#summary-of-command-lines)
 <!--- TOC END -->
 
 # Introduction
@@ -130,3 +131,49 @@ The meaning of the columns shown in the above summary list is the following:
 `Recall`: recall
 
 `Cluster`: Number of clusters the templated-based model belongs to
+
+# Summary of command-lines
+
+## Run MULTICOM for structure prediction
+```
+Usage:
+   $ mkdir <output folder>
+   $ sh bin/run_multicom.sh <file name>.fasta  <output folder>
+
+   Example:
+   $ cd examples
+   $ mkdir 3e7u
+   $ sh ../bin/run_multicom2.sh 3e7u.fasta 3e7u
+```
+
+## Testing the individual predictor in MULTICOM2 (recommended)
+```
+Examples:
+   cd examples
+   hmmer3:
+   $ sh ../bin/P9-run-hmmer3.sh <target id> <file name>.fasta  <output folder>
+
+   hhsuite:
+   $ sh ../bin/P4-run-hhsuite.sh <target id> <file name>.fasta  <output folder>
+
+   psibalst:
+   $ sh ../bin/P8-run-psibalst.sh <target id> <file name>.fasta  <output folder>
+
+   DeepDist:
+   $ sh ../bin/P15-run-DeepDist.sh <target id> <file name>.fasta  <output folder>
+
+```
+
+## Configuring multicom2 packing scripts(optional)
+```
+cd src/pack_multicom/
+python configure.py
+
+# Use your own python environment or the python environment in tools directory to install required packages
+pip install -r requirements.txt
+
+Usage:
+    # activate your python environment first
+    # Use full path for <workdir> and <outputdir>
+    $ sh visualize_multicom_cluster/P1_organize_prediction_v2.sh <workdir> <target id> <outputdir>  
+```
