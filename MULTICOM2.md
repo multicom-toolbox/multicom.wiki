@@ -102,7 +102,7 @@ The meaning of the columns shown in the above summary list is the following:
 
 `Temp`: Template name
 
-`Freq`: 
+`Freq`: The frequency of the template being used for modeling
 
 `Ident`: Sequence identity between the template and the query sequence
 
