@@ -126,9 +126,9 @@ The meaning of the columns shown in the above summary list is the following:
 
 `AveRank`: average ranking score
 
-`Prec`: precision
+`Prec`: Contact precision 
  
-`Recall`: recall
+`Recall`: Contact recall
 
 `Cluster`: Number of clusters the templated-based model belongs to
 
