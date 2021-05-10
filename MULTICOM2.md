@@ -110,7 +110,7 @@ The meaning of the columns shown in the above summary list is the following:
 
 `Evalue`: E-value of the template hit
 
-`max`: Maximum pairwise tm-score
+`max`:Pairwise ranking score
 
 `gdt`: Pairwise gdt-ts score
 
