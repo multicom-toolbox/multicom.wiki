@@ -112,9 +112,9 @@ The meaning of the columns shown in the above summary list is the following:
 
 `max`: Maximum pairwise tm-score
 
-`gdt`: average GDT-TS score comparing with models within the cluster
+`gdt`: pairwise gdt-ts score
 
-`tm`: average TM-score comparing with models within the cluster
+`tm`: pairwise TM-score
 
 `rcla`: Number of regular clashes
 
