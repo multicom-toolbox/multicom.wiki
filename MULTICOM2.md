@@ -112,19 +112,19 @@ The meaning of the columns shown in the above summary list is the following:
 
 `max`: Maximum pairwise tm-score
 
-`gdt`: pairwise gdt-ts score
+`gdt`: Pairwise gdt-ts score
 
-`tm`: pairwise tm-score
+`tm`: Pairwise tm-score
 
 `rcla`: Number of regular clashes
 
 `scla`: Number of severe clashes
 
-`sbrod`: sbrod ranking score
+`sbrod`: SBROD ranking score
 
-`drank`: distance-based ranking score
+`drank`: Distance-based ranking score
 
-`AveRank`: average ranking score
+`AveRank`: Average ranking score
 
 `Prec`: Contact precision 
  
