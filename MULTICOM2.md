@@ -114,7 +114,7 @@ The meaning of the columns shown in the above summary list is the following:
 
 `gdt`: pairwise gdt-ts score
 
-`tm`: pairwise TM-score
+`tm`: pairwise tm-score
 
 `rcla`: Number of regular clashes
 
